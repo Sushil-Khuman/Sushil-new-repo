@@ -1,0 +1,19 @@
+ HTML BASICS:
+ 1. <html> Root element of the document.
+ 2. <head> Meta information like title, stylesheets.
+ 3. <body> Visisble content on the webpage.
+ 4. <h1> to <h6> Headings (from most important to least)
+ 5. <p>   Paragraphs
+ 6. <br>  Line break
+ 7. <hr>  Horizontal line
+ 8. <strong> Bold text (semantic)
+ 9. <em>  Italic text (semantic)
+ 10. <a>  Anchor (Hyperlinks)
+ 11. <img> Image tag
+ 12. <ul>, <ol>, <li> Lists
+ 13. <div>, <span>  containers for grouping and styling.
+
+ Semantic and Non-Semantic elements:
+ Semantic  Meamimgful eg: <article>, <section>, <header>, <footer>.
+
+ Non-Semantic eg: <div>, <span>.

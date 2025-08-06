@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+
+    <style>
+        form{
+            width: 300px;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+        }
+        input,textarea,select{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button{
+            background-color: #007bff;
+            border: none;
+            margin-top: 5px;
+            padding: 5px;
+            border-radius: 5px;
+            color: whitesmoke;
+        }
+    </style>
+
+
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <br>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" required>
+        <br>
+        <br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"/>Male 
+        <input type="radio" name="gender" value="female"/>Female 
+        <br>
+        <br>
+        <label>Hobbies:</label>
+        <input type="checkbox" value="reading"> Reading
+        <input type="checkbox" value="paying"> playing Guitar
+        <input type="checkbox" value="snging"> Singing
+        <input type="checkbox" value="coding"> Coding
+        <br>
+        <br>
+        <label for="city">City:</label>
+        <select id="city">
+            <option value="">--Select--
+                <option value="delhi">Delhi</option>
+                <option value="banglore">Bangalore</option>
+                <option value="imphal">Imphal</option>
+                <option value="shillong">Shillong</option>
+            </option>
+        </select>
+        <br>
+        <br>
+        <label for="message">Message:</label>
+        <textarea id="message" rows="3"></textarea>
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+
+</body>
+</html>

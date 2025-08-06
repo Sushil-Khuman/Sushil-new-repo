@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+
+    <style>
+        body {
+            padding: 5px;
+        }
+        label {
+            display: inline-block;
+            padding: 10px;
+            margin-left: 40%;
+        }
+        input:focus {
+            background-color: azure;
+            border: 2px solid red;
+        }
+        a {
+            text-decoration: none;
+            margin-left: 40%;
+        }
+        a:hover {
+            color: green;
+        }
+        a:visited {
+            color: red;
+        }
+        button {
+            padding: 5px;
+            border: none;
+            background-color: rgb(143, 245, 245);
+            border-radius: 3px;
+        }
+        button:hover {
+            background-color: rgb(15, 101, 250);
+            color: white;
+        }
+        button:active {
+            background-color: rgb(14, 239, 14);
+        }
+        button {
+            margin-left: 50%;
+        }
+        
+
+        
+    </style>
+</head>
+<body>
+    <h1>Demonstration of Pseudo-Class</h1>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Your Name ">
+    <br>
+    <br>
+    <label for="place">Address:</label>
+    <input type="text" >
+    <br>
+    <br>
+    <label for="pin-code">Pin-Code:</label>
+    <input type="numbers" id="pin-code">
+    <br>
+    <br>
+    <label class="courses">Course Offered:
+        <br>
+        <br>
+       <input type="checkbox" value="web-development">Web Development
+       <br>
+       <br>
+       <input type="checkbox" value="data-analytic">Data Analytic
+       <br>
+       <br>
+       <input type="checkbox" value="cloud-computing">Cloud Computing
+       <br>
+       <br>
+       <input type="checkbox" value="web-designing">Web Designing
+    </label>   
+    <br>
+    <br>
+    <a href="#">Get in touch:sushilkhuman2000@gmail.com</a>
+    <br>
+    <br>
+    <button type="submit">Submit</button>  
+
+    
+</body>
+</html>

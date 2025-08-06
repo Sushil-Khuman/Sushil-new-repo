@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Height and width</title>
+
+    <style>
+        .fixed {
+            background-color: lightcoral;
+            width: 300px;
+            height: 100px;
+            padding: 5px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .relative {
+            background-color: palegreen;
+            padding: 5px;
+            width: 100%;
+            height:100px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .viewport {
+            background-color: turquoise;
+            padding: 5px;
+            width: 100vw;
+            height: 20vh;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .limited {
+            background-color: powderblue;
+            padding: 5px;
+            width: 500px;
+            max-width: 80%;
+            min-height: 100px;
+            text-align: center;
+            margin-bottom: 10px;
+            overflow: auto;
+        }
+        h2 {
+            background-color: gainsboro;
+            padding: 5px;
+            text-align: center;
+            margin-bottom: 10px;
+
+        }
+     
+
+    </style>
+</head>
+<body>
+    <h2>Demonstration of Height and Width using CSS</h2>
+
+    <div class="fixed">This box has fixed dimentions 
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, odio animi molestiae dicta sequi praesentium nihil velit numquam consequatur nesciunt?</p>
+    </div>
+
+    <div class="relative">This box has relative dimentions
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate possimus quas aut nemo aliquam corporis corrupti harum quaerat? Ea nostrum praesentium odio illum, incidunt eos?</p>
+    </div>
+    <div class="viewport">This box used viewport unit
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Commodi ut eius ea adipisci quas cumque consequuntur et culpa, ad quasi nisi repellendus maiores illo, vitae sequi! Tempora enim, vitae aperiam esse a explicabo labore cumque veritatis? Optio, iste error. Voluptatem iste enim commodi veniam architecto quisquam odio dolor quibusdam neque.</p>
+    </div>
+    <div class="limited">This box has max width and min height
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam, aut non excepturi fugiat explicabo impedit, neque omnis quos reprehenderit ipsum ducimus praesentium, quis cumque animi ut veritatis nesciunt quidem sit ea modi ullam! Reprehenderit, suscipit dignissimos saepe nesciunt rem doloremque vitae neque, eum id laboriosam blanditiis ipsa cupiditate quisquam commodi.</p>
+    </div>
+</body>
+</html>

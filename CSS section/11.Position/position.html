@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+
+    <style>
+        .static {
+            position: static;
+            background-color: rgb(239, 196, 210);
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+        .relative {
+            position: relative;
+            background-color: lightcyan;
+            padding: 10px;
+            width: 100%;
+        }
+        .relative-container {
+            position: relative;
+            background-color: lavender;
+            width: 300px;
+            height: 200px;
+            margin-top: 20px;
+        }
+        .absolute {
+            position: absolute;
+            top: 20px;
+            left: 5px;
+            right: 5px;
+            background-color: snow;
+            padding: 10px;
+        }
+        .sticky {
+            background-color: lightblue;
+            position: sticky;
+            top: 0px;
+        }
+        .fixed {
+            position: fixed;
+            bottom: 20px;
+            background-color: lightcoral;
+            padding: 10px;
+            color: aquamarine;
+            left: 50%;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <h1>Demonstration of Positions using CSS</h1>
+
+    <div class="static">
+       <h3> A Brief History OF Manipur</h3>
+    </div>
+    <div class="relative">Manipur, known as "Kangleipak" historically, boasts a rich and complex past. Originally a kingdom with prosperous trade routes, it was annexed by the British after the Anglo-Manipur War of 1891. Later, it became a princely state under British rule and eventually merged with India in 1947.</div>
+
+    <div class="relative-container">
+        <div class="absolute">Manipur means "land full of gems". It is located in the green corner of eastern India, bordering Myanmar . It is surrounded by blue hills and an oval-shaped valley in the middle, rich in art and tradition and filled with the natural splendor of nature. It is a melting pot of culture.</div>
+    </div>
+
+    <div class="sticky"><h3>More about Manipur</h3></div>
+    <div style="height:1000px">
+        <p>
+            Manipur is a state in northeastern India with Imphal as its capital. It borders the Indian states of Assam to the west, Mizoram to the south, and Nagaland to the north and shares the international border with Myanmar, specifically the Sagaing Region to the east and Chin State to the southeast. Covering an area of 22,330 square kilometers (8,621 mi²), the state consists mostly of hilly terrain with the 1813-square-kilometre (700 mi²) Imphal Valley inhabited by the Meitei (Manipuri) community, historically a kingdom. Surrounding hills are home to Naga and Kuki-Zo communities, who speak Tibeto-Burman languages. The official language and lingua franca, Meitei (Manipuri), also belongs to the Tibeto-Burman family.
+            <br>
+            During the days of the British Raj, Manipur was one of the princely states. Prior to the British departure in 1947, Manipur acceded to the Dominion of India, along with roughly 550 other princely states. In September 1949, the ruler of Manipur signed a merger agreement with India, giving up his kingdom and obtaining a privy purse in return. Many Meitei people feel that their self-determination was violated by the agreement since the legislature elected under the constitution was not consulted. Followed by contestation of the merger by groups in Manipur, resulting in a 50-year insurgency in the state for independence from India. From 2009 through 2018, the conflict was responsible for the violent deaths of over 1000 people.
+            <br>
+            Manipur has primarily an agrarian economy, with significant hydroelectric power generation potential. It is connected to other areas by daily flights through Imphal Airport, the second largest in northeastern India. Manipur is home to many sports and the origin of Manipuri dance, and is credited with introducing polo to Europeans.
+        </p>
+    </div>
+    <br>
+
+    <div class="fixed">Thank You</div>
+
+
+</body>
+</html>

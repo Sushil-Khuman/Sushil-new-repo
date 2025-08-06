@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+    <style>
+        table{
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th,td{
+            border: 1px solid black;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        thead{
+            background-color: lightgray;
+        }
+
+        .alpha,.gamma{
+            background-color: rgb(189, 249, 229);
+        }
+
+        .beta,.delta{
+            background-color: rgb(215, 182, 247);
+        }
+
+        tfoot{
+            background-color: antiquewhite;
+        }
+
+        h2{
+            margin-left: 30px;
+        }
+
+
+
+    </style>
+
+
+</head>
+<body>
+    <h1>Demonstration of Table tags in HTML</h1>
+
+    <h2>Marks secured by students</h2>
+
+    <table>
+        <thead>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Mark</th>
+        </thead>
+
+        <tbody>
+            <tr class="alpha">
+                <td>Michael</td>
+                <td>Science</td>
+                <td>93</td>
+            </tr>
+            <tr class="beta">
+                <td>Lanchenba</td>
+                <td>Science</td>
+                <td>89</td>
+            </tr>
+            <tr class="gamma">
+                <td>Bino</td>
+                <td>Science</td>
+                <td>90</td>
+            </tr>
+            <tr class="delta">
+                <td>Rahul</td>
+                <td>Science</td>
+                <td>75</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <td colspan="3">Total No. of students and their marks</td>
+        </tfoot>
+
+
+    </table>
+
+
+</body>
+</html>

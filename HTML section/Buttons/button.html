@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bttons</title>
+    <style>
+        button:hover{
+            background-color: rgb(0, 95, 179);
+        }
+
+
+        button{
+            background-color:#007bff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-left: 50%;
+            color: azure;
+        }
+
+        .danger{
+            background-color: crimson;
+        }
+
+        .disabled-btn{
+            background-color: lightgray;
+            cursor: not-allowed;
+            color: black;
+        }
+        input{
+            background-color: rgb(206, 168, 241);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-left: 50%;
+            color: azure;
+        }
+        .win{
+            background-color: rgb(27, 193, 41);
+        }
+    </style>
+</head>
+<body>
+    <h1>Demonstration of Button tags in HTML</h1>
+
+    <button>Sign-up</button>
+    <br>
+    <br>
+    <button>Log-in</button>
+    <br>
+    <br>
+    <button class="danger">Delete</button>
+    <br>
+    <br>
+    <button class="disabled-btn">Disabled</button>
+    <br><br>
+    <input type="submit" value="Submit" />
+    <br>
+    <br>
+    <input type="reset" value="Reset"/>
+    <br>
+    <br>
+    <input class="win" type="button" value="Success"/>
+
+</body>
+</html>
